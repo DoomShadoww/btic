@@ -1,0 +1,783 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>B&TIC</title>
+  <meta name="description" content="B&TIC — Impresión Gran Formato, Data Center, Transformación Digital y Nube. Soluciones integrales para empresas."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="dns-prefetch" href="https://cdnjs.cloudflare.com">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="1.css">
+  
+</head>
+<body>
+  <canvas id="particles" class="particles-canvas"></canvas>
+
+  <header>
+    
+    <div class="logo-glow">
+      <img src="assets/LOGO FINAL B&TIC MARCA REGISTRADA.png" 
+          alt="B&TIC"
+          class="brand-logo"
+          width="921"
+          height="1022"
+          decoding="async"
+          fetchpriority="high">
+    </div>
+
+    <div class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+
+    <nav id="navbar" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#nosotros">Nosotros</a>
+      <div class="nav-dropdown">
+        <button type="button" class="nav-dropdown-trigger" aria-haspopup="true" aria-expanded="false">
+          Servicios <i class="fa-solid fa-chevron-down"></i>
+        </button>
+        <div class="nav-dropdown-menu">
+          <a href="#wide">Wide Format</a>
+          <a href="#datacenter">Data Center</a>
+          <a href="#transformacion">Transformación Digital</a>
+          <a href="#nube">Nube</a>
+        </div>
+      </div>
+      <a href="#becarios">Únete</a>
+      <a href="#contacto" class="cta">Contacto</a>
+    </nav>
+  </header>
+
+
+  <main class="page-shell">
+    <section id="inicio" class="hero bg-blue">
+        <video autoplay muted loop playsinline preload="metadata" class="hero-video">
+          <source src="assets/Sistema.mp4" type="video/mp4">
+        </video>
+      <div class="content fade-in">
+        <span class="kicker">Soluciones Integrales · Impresión · Infraestructura</span>
+        <h1 class="hero-title brand-title glow">B&TIC</h1>
+        <h1 class="hero-title glow">Tecnología aplicada a la impresión y la infraestructura empresarial</h1>
+        <p class="lead">Impulsamos la producción, automatizamos procesos y protegemos tu información con soluciones de impresión gran formato, data center y nube pensadas para empresas modernas.</p>
+        <div class="hero-ctas">
+          <a href="#wide" class="btn primary" id="heroWideBtn">Explora Wide Format</a>
+          <a href="#transformacion" class="btn" id="heroSolutionsBtn">Ver soluciones</a>
+        </div>
+
+        <div class="stats-hero">
+          <div class="stat">
+            <small style="color:var(--muted)">Años</small>
+            <strong id="stat-years">20+</strong>
+          </div>
+          <div class="stat">
+            <small style="color:var(--muted)">Proyectos</small>
+            <strong id="stat-projects">+1200</strong>
+          </div>
+          <div class="stat">
+            <small style="color:var(--muted)">Soporte</small>
+            <strong id="stat-uptime">99.99%</strong>
+          </div>
+        </div>
+      </div>
+
+     <div class="preview-carousel">
+  <div class="carousel-track">
+
+    <!-- Slide 1 -->
+    <aside class="preview-card slide active">
+      <div class="preview-media">
+        <img src="assets/Pagewide.png" alt="Impresora wide format" width="800" height="600" fetchpriority="high" decoding="async">
+      </div>
+      <div class="preview-info">
+        <div>
+          <div class="title">HP PageWide XL Pro 5200</div>
+          <div class="subtitle">Velocidad + integración de red</div>
+        </div>
+        <a href="#contacto" class="btn">Ficha técnica</a>
+      </div>
+    </aside>
+
+    <!-- Slide 2 -->
+    <aside class="preview-card slide">
+      <div class="preview-media">
+        <img src="assets/Printer.png" alt="Soluciones de impresión" width="1200" height="928" decoding="async">
+      </div>
+      <div class="preview-info">
+        <div>
+          <div class="title">HP Designjet Smart Tank</div>
+          <div class="subtitle">Alta precisión en planos</div>
+        </div>
+        <a href="#contacto" class="btn">Ficha técnica</a>
+      </div>
+    </aside>
+
+    <!-- Slide 3 -->
+    <aside class="preview-card slide">
+      <div class="preview-media">
+        <img src="assets/c08776570.png" alt="Equipo profesional" width="573" height="430" decoding="async">
+      </div>
+      <div class="preview-info">
+        <div>
+          <div class="title">HP Designjet cm 3800</div>
+          <div class="subtitle">Rendimiento económico</div>
+        </div>
+        <a href="#contacto" class="btn">Ficha técnica</a>
+      </div>
+    </aside>
+    
+
+  </div>
+
+  <!-- Indicadores -->
+  <div class="carousel-indicators">
+    <div class="indicator active"><span class="progress"></span></div>
+    <div class="indicator"><span class="progress"></span></div>
+    <div class="indicator"><span class="progress"></span></div>
+  </div>
+
+</div>
+
+    </section>
+
+    <section id="nosotros" class="section bg-contrast">
+      <div class="heading">
+        <h2>Nosotros</h2>
+        <div style="color:var(--muted)">Más de 20 años construyendo confianza tecnológica</div>
+      </div>
+
+      <div class="section-grid section-grid--about">
+        <div class="card fade-in">
+          <h3>Nuestra misión</h3>
+          <p>Entregar soluciones tecnológicas que permitan a empresas producir más rápido, con mayor calidad y menor costo total de operación. Integramos hardware, software y servicios especializados.</p>
+          <h3 style="margin-top:18px">Valores</h3>
+          <ul style="color:var(--muted)">
+            <li>Compromiso con la calidad</li>
+            <li>Innovación aplicada</li>
+            <li>Transparencia y soporte 24/7</li>
+          </ul>
+        </div>
+
+        <div class="card fade-in">
+          <h3>Partners</h3>
+          <p style="color:var(--muted)">Trabajamos con fabricantes líderes:  </p>
+          <div style="height:12px"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="badge">MICROSOFT</span>
+            <span class="badge">HP</span>
+            <span class="badge">DELL</span>
+            <span class="badge">ADOBE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="slogan" class="section bg-slogan slogan-section">
+      <div class="slogan-stage fade-in" aria-label="Innovación, precisión, soporte y confianza">
+        <div class="gear-orbit" aria-hidden="true">
+          <div class="gear-ring gear-ring--outer">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+          <div class="gear-ring gear-ring--inner">
+            <i class="fa-solid fa-gear"></i>
+          </div>
+          <div class="gear-core">B&amp;TIC</div>
+        </div>
+
+        <div class="slogan-copy">
+          <span class="kicker">Nuestro motor</span>
+          <h2>Soluciones que convierten tecnología en resultados</h2>
+          <p>Integramos cada pieza para que tu operación avance con claridad, velocidad y soporte real.</p>
+        </div>
+
+        <div class="keyword-cloud" aria-hidden="true">
+          <span style="--i:0">Innovación</span>
+          <span style="--i:1">Precisión</span>
+          <span style="--i:2">Automatización</span>
+          <span style="--i:3">Infraestructura</span>
+          <span style="--i:4">Nube</span>
+          <span style="--i:5">Soporte</span>
+          <span style="--i:6">Confianza</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="wide" class="section bg-blue">
+      <div class="heading">
+        <h2>Impresoras Wide Format destacadas</h2>
+        <div style="color:var(--muted)">Filtra por:
+          <select id="filter" class="filter-select">
+            <option value="all">Todos</option>
+            <option value="hp">HP</option>
+            <!-- <option value="epson">Epson</option> -->
+            <option value="other">Otros</option>
+          </select>
+        </div>
+      </div>
+      <div class="grid" id="productGrid">
+        <div class="card fade-in" data-brand="hp">
+            <div class="thumb"><img src="assets/Pagewide.png" alt="Plotter HP" class="img-contain" loading="lazy" decoding="async" width="800" height="600"/></div>
+            <h3>HP PageWide XL Pro 5200</h3>
+            <p>Plotter de alto rendimiento para CAD y GIS. Integración de red avanzada.</p>
+            <div style="color:var(--accent-cyan); font-size:13px; font-weight:700">Impresión Técnica</div>
+        </div>
+        <div class="card fade-in" data-brand="epson">
+            <div class="thumb"><img src="assets/Printer.png" alt="Epson SureColor" loading="lazy" decoding="async" width="1200" height="928"/></div>
+            <h3>HP DesignJet Smart Tank</h3>
+            <p>Calidad fotográfica y artística inigualable. Ideal para galerías y señalización premium.</p>
+            <div style="color:var(--accent-cyan); font-size:13px; font-weight:700">Gráfico y Fotografía</div>
+        </div>
+        <div class="card fade-in" data-brand="hp">
+            <div class="thumb"><img src="assets/c08776570.png" alt="HP Latex Printer" class="img-contain" loading="lazy" decoding="async" width="573" height="430"/></div>
+            <h3>HP DesignJet cm 3800</h3>
+            <p>Tinta blanca para aplicaciones versátiles. Sostenibilidad y velocidad comercial.</p>
+            <div style="color:var(--accent-cyan); font-size:13px; font-weight:700">Señalización y Decoración</div>
+        </div>
+        </div>
+      <div class="accent-line" style="height:2px;top:calc(50% + 80px);left: -60px"></div>
+    </section>
+
+    <section id="datacenter" class="section bg-datacenter">
+      <div class="heading">
+        <h2>Data Center & Infraestructura</h2>
+        <div style="color:var(--muted)">Disponibilidad, seguridad y escalabilidad para tus operaciones críticas</div>
+      </div>
+
+      <div class="rack-grid">
+        <div class="rack fade-in">
+          <h3>Servicios administrados</h3>
+          <p>Soluciones que optimizan tu operación con soporte continuo y mínima interrupción.</p>
+          <div style="height:12px"></div>
+          <ul style="color:var(--muted)">
+            <li>Nube</li>
+            <li>Servicio de mantenimiento HP</li>
+            <li>Refacciones HP</li>
+          </ul>
+        </div>
+
+        <div class="rack fade-in" style="position:relative;">
+          <h3>Seguridad & Compliance</h3>
+          <p>Infraestructura segura con cifrado, segmentación de red y auditorías periódicas. Cumplimos normativas y mejores prácticas.</p>
+          <div style="height:12px"></div>
+          <div style="color:var(--muted)">Certificaciones y controles: ISO, patching, accesos restringidos.</div>
+
+          <div class="line-anim" aria-hidden>
+            <svg viewBox="0 0 800 160" preserveAspectRatio="none">
+              <defs><linearGradient id="g1" x1="0" x2="1"><stop offset="0" stop-color="#00aef0"/><stop offset="1" stop-color="#7d3cfa"/></linearGradient></defs>
+              <path d="M0 120 C200 60, 400 160, 800 80" stroke="url(#g1)" stroke-width="2" fill="none" stroke-linecap="round" opacity="0.6"></path>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="transformacion" class="section bg-contrast">
+      <div class="heading">
+        <h2>Transformación Digital</h2>
+        <div style="color:var(--muted)">Automatizamos tu flujo de trabajo desde el diseño hasta la entrega física.</div>
+      </div>
+
+      <div class="section-grid section-grid--split">
+        <div class="card fade-in">
+          <h3>Automatización de procesos</h3>
+          <p>Implementamos pipelines para producción gráfica: ingestión, preflight automático, colas de impresión y reporting en tiempo real.</p>
+          <div style="height:12px"></div>
+          <div class="steps">
+            <div class="step"><div class="num">1</div><div><strong>Diagnóstico</strong><div style="color:var(--muted)">Evaluamos sistemas y cuellos de botella.</div></div></div>
+            <div class="step"><div class="num">2</div><div><strong>Integración</strong><div style="color:var(--muted)">Conectamos ERPs, DAMs y RIPs para pipelines automatizados.</div></div></div>
+            <div class="step"><div class="num">3</div><div><strong>Optimización</strong><div style="color:var(--muted)">Medimos y reducimos tiempos y costos de producción.</div></div></div>
+          </div>
+        </div>
+
+        <div class="card fade-in">
+          <h3>Casos de uso</h3>
+          <p style="color:var(--muted)">Integración para retail, arquitectos y agencias publicitarias con flujos de aprobación y entregas automatizadas.</p>
+          <div style="height:12px"></div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap">
+            <span class="badge">Workflow</span>
+            <span class="badge">Integración CAD</span>
+            <span class="badge">RIP Management</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="nube" class="section bg-cloud">
+      <div class="heading">
+        <h2>Nube & Servicios Cloud</h2>
+        <div style="color:var(--muted)">Impresión desde la nube, sincronización y almacenamiento seguro.</div>
+      </div>
+
+      <div class="cloud-grid">
+        <div class="card fade-in">
+          <h3>Impresión desde la nube</h3>
+          <p>Sube archivos, controla colas y envía jobs a tus impresoras sin depender de una estación local.</p>
+          <div style="height:12px"></div>
+          <div style="color:var(--muted)">Integración con DAMs y sistemas de autorización para control de calidad.</div>
+        </div>
+
+        <div class="card fade-in">
+          <h3>Backup & Recuperación</h3>
+          <p>Copias automáticas, versionado y recuperación rápida para minimizar tiempos de inactividad.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h3>Escalabilidad</h3>
+          <p>Servicios que crecen con tu demanda: balanceo, orquestación y provisión automatizada de recursos.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="casos" class="section bg-contrast">
+      <div class="heading">
+        <h2>Casos de éxito</h2>
+        <div style="color:var(--muted)">Historias reales, resultados medibles</div>
+      </div>
+
+      <div class="cases-grid">
+        <div class="card fade-in">
+          <strong>Retail Nacional</strong>
+          <p style="color:var(--muted)">Reducción del 40% en tiempos de entrega de material POP con una flota integrada y automatizada.</p>
+        </div>
+        <div class="card fade-in">
+          <strong>Estudio de Arquitectura</strong>
+          <p style="color:var(--muted)">Impresión directa desde sistemas CAD, reduciendo reprocesos y mejorando control de versiones.</p>
+        </div>
+        <div class="card fade-in">
+          <strong>Agencia Creativa</strong>
+          <p style="color:var(--muted)">Pipeline de pruebas cromáticas y pruebas de impresión que redujeron costos de material en 25%.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="becarios" class="section bg-interns interns-section">
+      <div class="heading">
+        <h2>Becarios</h2>
+        <div style="color:var(--muted)">Impulsa tu carrera colaborando en proyectos reales de tecnología</div>
+      </div>
+
+      <div class="interns-layout">
+        <div class="interns-intro">
+          <span class="kicker">Talento en crecimiento</span>
+          <h3>Aprende, construye y aporta desde el primer día</h3>
+          <p>Buscamos personas curiosas, responsables y con ganas de desarrollarse en soluciones de impresión, infraestructura, nube y automatización.</p>
+          <div class="interns-actions">
+            <a href="#contacto" class="btn primary">Postularme</a>
+            <a href="mailto:ventas@btic.mx?subject=Interes%20en%20programa%20de%20becarios" class="btn">Enviar CV</a>
+          </div>
+        </div>
+
+        <div class="interns-track">
+          <div class="intern-card">
+            <i class="fa-solid fa-laptop-code"></i>
+            <h3>Áreas</h3>
+            <p>Soporte técnico, automatización, infraestructura, administración cloud y documentación de proyectos.</p>
+          </div>
+          <div class="intern-card">
+            <i class="fa-solid fa-route"></i>
+            <h3>Ruta</h3>
+            <p>Onboarding guiado, acompañamiento por equipo senior y objetivos claros por etapa.</p>
+          </div>
+          <div class="intern-card">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Crecimiento</h3>
+            <p>Participación en implementaciones reales, buenas prácticas y desarrollo de habilidades profesionales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section bg-blue contact-section">
+      <div class="heading"><h2>Contáctanos</h2><div style="color:var(--muted)">Hablemos de tu proyecto — cotizaciones y demos</div></div>
+      <div class="contact-layout">
+        <form id="contactForm" class="card contact-form" action="send-mail.php" method="post" novalidate>
+          <label class="form-title">Solicitud de contacto</label>
+          <input name="name" autocomplete="name" placeholder="Tu nombre" required />
+          <input name="company" autocomplete="organization" placeholder="Empresa" />
+          <input name="email" type="email" autocomplete="email" placeholder="Correo electrónico" required />
+          <select name="interest" id="interestSelect" required>
+            <option value="">Seleccione impresora</option>
+
+            <option value="HP PageWide XL Pro 5200" data-pdf="hp5200">HP PageWide XL Pro 5200</option> 
+            <option value="HP Designjet Smart Tank">HP Designjet Smart Tank</option>
+            <option value="Designjet cm 3800">Designjet cm 3800</option>
+            <!-- <option value="ricohProC7200"></option> -->
+            <!-- Agrega todas las que quieras -->
+          </select>
+          <textarea name="message" placeholder="Cuéntanos qué necesitas" required></textarea>
+          <button type="submit" class="btn primary">Enviar solicitud</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+
+        <div class="contact-panel">
+          <div class="card fade-in">
+            <h3>Contacto directo</h3>
+            <p style="color:var(--muted)">Tel: (449) XXX-XXXX<br/>Correo: <a href="mailto:ventas@btic.mx">ventas@btic.mx</a></p>
+            <div style="height:12px"></div>
+            <div style="font-weight:700">Ubicación</div>
+            <div style="color:var(--muted)">Aguascalientes, México</div>
+            <div style="height:12px"></div>
+            <div style="color:var(--muted)">Horario: Lun-Vie 9:00 - 18:00</div>
+          </div>
+
+          <div class="card fade-in" style="margin-top:12px">
+            <h3>Solicita una demo</h3>
+            <p style="color:var(--muted)">Agenda demo presencial o remota para evaluar equipos e integración.</p>
+            <div style="height:12px"></div>
+            <a href="#contacto" class="btn primary" style="text-transform:uppercase;">Agendar demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button type="button" class="scroll-top-btn" id="scrollTopBtn" aria-label="Volver al inicio">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+  <script>
+    (() => {
+      const scrollTopButton = document.getElementById('scrollTopBtn');
+      if (!scrollTopButton) return;
+
+      const toggleScrollTopButton = () => {
+        scrollTopButton.classList.toggle('scroll-top-visible', window.scrollY > 80);
+      };
+
+      scrollTopButton.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
+      toggleScrollTopButton();
+      window.addEventListener('scroll', toggleScrollTopButton, { passive: true });
+      window.addEventListener('load', toggleScrollTopButton);
+    })();
+  </script>
+
+  <footer>
+    <div style="display:flex;gap:18px;align-items:center">
+      <div class="logo-glow">
+      <img src="assets/LOGO FINAL B&TIC MARCA REGISTRADA.png" 
+          alt="B&TIC"
+          class="brand-logo"
+          width="921"
+          height="1022"
+          loading="lazy"
+          decoding="async">
+    </div>
+      <div>
+        <div style="font-weight:800">B&amp;TIC</div>
+        <div style="color:var(--muted);font-size:13px">Soluciones tecnológicas e impresión industrial</div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:28px;align-items:center;flex-wrap:wrap;justify-content:center;">
+      <div class="footer-links">
+        <div style="display:flex;flex-direction:column">
+          <strong>Servicios</strong>
+          <a href="#wide">Wide Format</a>
+          <a href="#datacenter">Data Center</a>
+          <a href="#nube">Nube</a>
+        </div>
+        <div style="display:flex;flex-direction:column">
+          <strong>Empresa</strong>
+          <a href="#nosotros">Nosotros</a>
+          <a href="#casos">Casos</a>
+          <a href="#becarios">Becarios</a>
+          <a href="#contacto">Contacto</a>
+        </div>
+      </div>
+      <div style="color:var(--muted);font-size:13px;text-align:center;">© B&amp;TIC 2025 — Hecho por <span style="color:var(--accent-blue)">Bry</span></div>
+    </div>
+        <div class="social-bar">
+        <a href="https://www.facebook.com/p/Servicios-BTIC-61565516844399/" target="_blank" class="social-icon" aria-label="Facebook">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/bticconsultant?igsh=NXJzdnNhb3pqdWM3" target="_blank" class="social-icon" aria-label="Instagram">
+          <i class="fab fa-instagram"></i>
+        </a>
+        <a href="https://www.linkedin.com/company/b-tic/" target="_blank" class="social-icon" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+        <!-- <a href="https://www.youtube.com/@bticmx" target="_blank" class="social-icon" aria-label="YouTube">
+          <i class="fab fa-youtube"></i>
+        </a> -->
+      </div>
+
+    </footer>
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        const menuToggle = document.getElementById('menuToggle');
+        const navbar = document.getElementById('navbar');
+        const header = document.querySelector('header');
+        const navLinks = document.querySelectorAll('#navbar a');
+        const revealItems = document.querySelectorAll('.section .heading, .section .card, .rack, .step, .slogan-stage, .interns-intro, .intern-card');
+
+        if ('IntersectionObserver' in window) {
+            revealItems.forEach((item, index) => {
+                item.classList.add('reveal-on-scroll');
+                item.style.setProperty('--reveal-delay', `${Math.min(index % 4, 3) * 90}ms`);
+            });
+
+            const revealObserver = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        revealObserver.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.16, rootMargin: '0px 0px -60px 0px' });
+
+            revealItems.forEach(item => revealObserver.observe(item));
+        }
+
+        // 1. Funcionalidad del Menú Hamburguesa
+        menuToggle.addEventListener('click', () => {
+            navbar.classList.toggle('show');
+            menuToggle.classList.toggle('active');
+        });
+
+        // Cerrar el menú al hacer clic en un enlace (para móvil)
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navbar.classList.contains('show')) {
+                    navbar.classList.remove('show');
+                    menuToggle.classList.remove('active');
+                }
+            });
+        });
+
+        const updateScrollState = () => {
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+
+        };
+
+        // 2. Funcionalidad del Scroll en Header
+        updateScrollState();
+        window.addEventListener('scroll', updateScrollState, { passive: true });
+
+        // 3. Funcionalidad del filtro de productos
+        document.getElementById('filter').addEventListener('change', (e) => {
+            const selected = e.target.value;
+            const products = document.querySelectorAll('#productGrid .card');
+            products.forEach(product => {
+                if (selected === 'all' || product.getAttribute('data-brand') === selected) {
+                    product.style.display = 'block';
+                } else {
+                    product.style.display = 'none';
+                }
+            });
+        });
+
+
+        // --- SCRIPT PARA PARTICULAS DE FONDO (Integrado) ---
+        const canvas = document.getElementById('particles');
+        if (!canvas) return; // Salir si el canvas no existe
+        
+        const ctx = canvas.getContext('2d');
+        let W, H;
+        let particles = [];
+        const particleCount = 70; // Cantidad de partículas a mostrar
+        const maxDistance = 100; // Distancia máxima para conectar partículas
+
+        // Función para ajustar el tamaño del canvas al viewport
+        function resizeCanvas() {
+            W = window.innerWidth;
+            H = window.innerHeight;
+            canvas.width = W;
+            canvas.height = H;
+        }
+
+        // Objeto Partícula
+        class Particle {
+            constructor() {
+                this.x = Math.random() * W;
+                this.y = Math.random() * H;
+                this.radius = 1 + Math.random() * 2; // Tamaño de la partícula
+                this.speedX = Math.random() * 0.5 - 0.25; // Velocidad X
+                this.speedY = Math.random() * 0.5 - 0.25; // Velocidad Y
+                // Color para que se vea bien en fondos oscuros
+                this.color = 'rgba(255, 255, 255, 0.8)'; 
+            }
+
+            // Actualizar posición de la partícula
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Rebotar en los bordes
+                if (this.x < 0 || this.x > W) this.speedX *= -1;
+                if (this.y < 0 || this.y > H) this.speedY *= -1;
+            }
+
+            // Dibujar la partícula
+            draw() {
+                ctx.fillStyle = this.color;
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // Inicializar las partículas
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < particleCount; i++) {
+                particles.push(new Particle());
+            }
+        }
+
+        // Conectar partículas cercanas
+        function connectParticles() {
+            let opacityValue = 1;
+            for (let a = 0; a < particles.length; a++) {
+                for (let b = a; b < particles.length; b++) {
+                    // Calcular distancia entre dos partículas
+                    let distance = Math.hypot(particles[a].x - particles[b].x, particles[a].y - particles[b].y);
+
+                    if (distance < maxDistance) {
+                        // Calcular opacidad basada en la distancia
+                        opacityValue = 1 - (distance / maxDistance);
+                        // Usando un color azul vibrante para las líneas de conexión
+                        ctx.strokeStyle = `rgba(0, 174, 240, ${opacityValue})`; 
+                        ctx.lineWidth = 1;
+                        ctx.beginPath();
+                        ctx.moveTo(particles[a].x, particles[a].y);
+                        ctx.lineTo(particles[b].x, particles[b].y);
+                        ctx.stroke();
+                    }
+                }
+            }
+        }
+
+        // Loop principal de animación
+        function animate() {
+            requestAnimationFrame(animate);
+            ctx.clearRect(0, 0, W, H); // Limpiar el canvas
+
+            connectParticles(); // Dibujar líneas
+            
+            // Dibujar y actualizar partículas
+            for (let i = 0; i < particles.length; i++) {
+                particles[i].update();
+                particles[i].draw();
+            }
+        }
+
+        // Ejecución inicial de las partículas
+        resizeCanvas();
+        initParticles();
+        animate();
+
+        // Listener para ajustar al cambiar el tamaño de la ventana
+        window.addEventListener('resize', resizeCanvas);
+        
+    }); // Cierre del primer y ÚNICO DOMContentLoaded
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    const contactForm = document.getElementById("contactForm");
+    const interestSelect = document.getElementById("interestSelect");
+    const formStatus = document.getElementById("formStatus");
+    const submitButton = contactForm.querySelector('button[type="submit"]');
+
+    const setStatus = (message, type = "info") => {
+        formStatus.textContent = message;
+        formStatus.dataset.type = type;
+    };
+
+    contactForm.addEventListener("submit", async (e) => {
+        e.preventDefault();
+
+        if (!contactForm.checkValidity()) {
+            contactForm.reportValidity();
+            setStatus("Revisa los campos requeridos antes de enviar.", "error");
+            return;
+        }
+
+        const formData = new FormData(contactForm);
+        const selectedOption = interestSelect.options[interestSelect.selectedIndex];
+        const selectedPdf = selectedOption?.dataset.pdf || "";
+
+        submitButton.disabled = true;
+        setStatus("Enviando solicitud...", "info");
+
+        try {
+            const response = await fetch(contactForm.action, {
+                method: "POST",
+                body: formData,
+                headers: { "Accept": "application/json" }
+            });
+
+            const result = await response.json().catch(() => ({
+                status: "error",
+                message: "El servidor no devolvió una respuesta válida."
+            }));
+
+            if (!response.ok || result.status !== "success") {
+                throw new Error(result.message || "No se pudo enviar la solicitud.");
+            }
+
+            setStatus("Solicitud enviada correctamente. Gracias por contactarnos.", "success");
+
+            if (selectedPdf) {
+                window.open(`fichas/${selectedPdf}.pdf`, "_blank", "noopener");
+            }
+
+            contactForm.reset();
+        } catch (error) {
+            setStatus(`Error al enviar el formulario: ${error.message}`, "error");
+        } finally {
+            submitButton.disabled = false;
+        }
+    });
+});
+</script>
+<script>
+const slides = document.querySelectorAll(".preview-card.slide");
+const indicators = document.querySelectorAll(".indicator");
+let current = 0;
+let timer;
+
+function activateSlide(i) {
+  slides.forEach(s => s.classList.remove("active"));
+  indicators.forEach(ind => ind.classList.remove("active"));
+
+  slides[i].classList.add("active");
+  indicators[i].classList.add("active");
+
+  current = i;
+}
+
+function nextSlide() {
+  let newIndex = (current + 1) % slides.length;
+  activateSlide(newIndex);
+}
+
+function restartTimer() {
+  clearInterval(timer);
+  indicators.forEach(ind => ind.querySelector(".progress").style.width = "0");
+  void document.body.offsetHeight; // reinicia animación CSS
+  timer = setInterval(nextSlide, 5000);
+}
+
+document.querySelectorAll(".indicator").forEach((el, i) => {
+  el.addEventListener("click", () => {
+    activateSlide(i);
+    restartTimer();
+  });
+});
+
+restartTimer();
+</script>
+
+</body>
+</html>
